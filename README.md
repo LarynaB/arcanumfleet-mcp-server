@@ -4,6 +4,8 @@
 
 [![ArcanumFleet MCP server](https://mcprush.com/badge/arcanumfleet-mcp/card.svg)](https://mcprush.com/to/arcanumfleet-mcp?ref=badge)
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/larynab/arcanumfleet-mcp-server)](https://m8ven.ai/mcp/larynab/arcanumfleet-mcp-server?s=readme)
+
 13-tool **x402 v2** Streamable HTTP & stdio MCP server for Solana trading signals, SPL rug-checks, whale/smart-money concentration, wallet profiling, Jupiter swap quotes, transaction simulation, 10-node Consensus Admiral verdicts, clean web extraction, and fast 0-API-key code audits.
 
 Pay per call in **USDC on Base (`eip155:8453`) or Solana** via HTTP `402 Payment Required` — **0 API keys, 0 subscriptions**.
