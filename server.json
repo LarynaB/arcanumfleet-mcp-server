@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.LarynaB/arcanumfleet-mcp-server",
   "title": "ArcanumFleet MCP Server",
-  "description": "13-tool x402 v2 MCP server for Solana audits, whale/wallet profiles, swaps & web extract (USDC).",
+  "description": "20-tool x402 v2 MCP server for Solana, Base & XRPL intelligence (USDC + RLUSD/XRP, no API keys).",
   "websiteUrl": "https://arcanumfleet.com/x402",
   "icons": [
     {
@@ -14,12 +14,12 @@
     "url": "https://github.com/LarynaB/arcanumfleet-mcp-server",
     "source": "github"
   },
-  "version": "1.0.2",
+  "version": "1.1.0",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "arcanumfleet-mcp-server",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "transport": {
         "type": "stdio"
       }

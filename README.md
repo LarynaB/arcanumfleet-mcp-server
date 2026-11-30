@@ -4,16 +4,19 @@
 
 [![ArcanumFleet MCP server](https://mcprush.com/badge/arcanumfleet-mcp/card.svg)](https://mcprush.com/to/arcanumfleet-mcp?ref=badge)
 
-13-tool **x402 v2** Streamable HTTP & stdio MCP server for Solana trading signals, SPL rug-checks, whale/smart-money concentration, wallet profiling, Jupiter swap quotes, transaction simulation, 10-node Consensus Admiral verdicts, clean web extraction, and fast 0-API-key code audits.
+20-tool **x402 v2** Streamable HTTP & stdio MCP server for Solana trading signals, SPL rug-checks, whale/smart-money concentration, wallet profiling, Jupiter swap quotes, transaction simulation, 10-node Consensus Admiral verdicts, Base and XRPL wallet profiles, domain enrichment, perp funding, Base DEX quotes, token radar, clean web extraction, and fast 0-API-key code audits.
 
-Pay per call in **USDC on Base (`eip155:8453`) or Solana** via HTTP `402 Payment Required` — **0 API keys, 0 subscriptions**.
+Pay per call in **USDC on Base (`eip155:8453`), Solana, Avalanche, Polygon, and Arbitrum**, or **RLUSD / XRP on XRPL**, via HTTP `402 Payment Required` — **0 API keys, 0 subscriptions**. Initialize and `tools/list` are free.
 
 - **Portal & Live 402 Tester:** https://arcanumfleet.com/x402
 - **Streamable HTTP MCP Endpoint:** `POST https://arcanumfleet.com/mcp`
+- **XRPL MCP Endpoint (RLUSD or XRP):** `POST https://arcanumfleet.com/mcp-xrpl`
+- **Official MCP Registry:** `io.github.LarynaB/arcanumfleet-mcp-server` (also `com.arcanumfleet/mcp`)
 - **npm:** https://www.npmjs.com/package/arcanumfleet-mcp-server
 - **x402-list:** https://x402-list.com/services/arcanumfleet
 - **x402scan:** https://www.x402scan.com/server/0d8404dc-ff8a-4c79-82ea-56e3841a819f
 - **Agent Skill:** https://arcanumfleet.com/skill.md
+- **Discovery:** https://arcanumfleet.com/.well-known/x402.json · https://arcanumfleet.com/llms.txt
 
 ## Quick Install
 
@@ -64,3 +67,11 @@ Pay per call in **USDC on Base (`eip155:8453`) or Solana** via HTTP `402 Payment
 | `arcanum_perp_funding` | 0.002 | Live Hyperliquid perp funding rates (1h/APR), OI & 24h volume |
 | `arcanum_base_dex_quote` | 0.002 | Live Base (eip155:8453) Aerodrome/Uniswap pool depth & swap quote |
 | `arcanum_token_radar` | 0.005 | Pre-token DeFi airdrop & implied-FDV radar (DeFiLlama TVL multiples) |
+
+## Payment rails
+
+- **USDC** on Base (`eip155:8453`), Solana, Avalanche (`eip155:43114`), Polygon (`eip155:137`), and Arbitrum (`eip155:42161`) — paid tool calls on `POST /mcp`
+- **RLUSD or XRP** on XRPL mainnet — same 20 tools on `POST /mcp-xrpl`
+- Stripe fiat via the MCPRush gateway is a separate, token-gated path and is not required for the public `/mcp` endpoint
+
+Payment proof: `X-PAYMENT` or `PAYMENT-SIGNATURE` header, or MCP-native `params._meta["x402/payment"]`.
