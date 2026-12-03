@@ -1,8 +1,8 @@
 {
   "name": "arcanumfleet-mcp-server",
-  "version": "1.0.1",
+  "version": "1.0.3",
   "mcpName": "io.github.LarynaB/arcanumfleet-mcp-server",
-  "description": "MCP server for ArcanumFleet x402 Solana trading signals, token audits, and engrams",
+  "description": "23-tool x402 v2 MCP server for Solana/Base/XRPL/Hyperliquid intel, gas oracle & URL safety (USDC)",
   "main": "index.js",
   "bin": { "arcanumfleet-mcp": "./index.js" },
   "scripts": { "start": "node index.js" }
