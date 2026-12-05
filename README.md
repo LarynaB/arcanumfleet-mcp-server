@@ -1,5 +1,7 @@
 # ArcanumFleet MCP Server (23 Live x402 v2 Tools)
 
+[![mcptry](https://mcptry.com/badge/com.arcanumfleet/mcp)](https://mcptry.com/servers/com.arcanumfleet/mcp)
+
 23 live pay-per-call Solana, Base, XRPL, Hyperliquid & web tools over x402 v2 (USDC, no API keys).
 
 - **Primary Remote MCP (Streamable HTTP):** `https://arcanumfleet.com/mcp`
