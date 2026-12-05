@@ -8,6 +8,7 @@
 - **Always-On Cloudflare Edge Mirror:** `https://edge.arcanumfleet.com/mcp`
 - **XRPL MCP (RLUSD / XRP):** `https://arcanumfleet.com/mcp-xrpl`
 - **Interactive Portal & 402 Tester:** https://arcanumfleet.com/x402
+- **Privacy Policy:** https://arcanumfleet.com/privacy
 - **Discovery:** `/.well-known/x402.json` · `/.well-known/agent-registration.json` · `/llms.txt`
 
 ## Quick Start (npx / stdio bridge)
