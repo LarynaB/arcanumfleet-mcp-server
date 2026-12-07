@@ -1,6 +1,7 @@
 # ArcanumFleet MCP Server (23 Live x402 v2 Tools)
 
 [![mcptry](https://mcptry.com/badge/com.arcanumfleet/mcp)](https://mcptry.com/servers/com.arcanumfleet/mcp)
+[![ArcanumFleet MCP Server — listed on Serverdex](https://serverdex.io/brand/badge.svg)](https://serverdex.io/server/io-github-larynab-arcanumfleet-mcp-server?utm_source=badge)
 
 23 live pay-per-call Solana, Base, XRPL, Hyperliquid & web tools over x402 v2 (USDC, no API keys).
 
