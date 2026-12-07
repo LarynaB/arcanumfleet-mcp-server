@@ -2,7 +2,7 @@
   "name": "arcanumfleet-mcp-server",
   "version": "1.0.3",
   "mcpName": "io.github.LarynaB/arcanumfleet-mcp-server",
-  "description": "23-tool x402 v2 MCP server for Solana/Base/XRPL/Hyperliquid intel, gas oracle & URL safety (USDC)",
+  "description": "25-tool x402 v2 MCP server for Solana/Base/XRPL/Hyperliquid intel, gas oracle & URL safety (USDC)",
   "main": "index.js",
   "bin": { "arcanumfleet-mcp": "./index.js" },
   "scripts": { "start": "node index.js" },

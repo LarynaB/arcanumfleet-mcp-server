@@ -1,9 +1,9 @@
-# ArcanumFleet MCP Server (23 Live x402 v2 Tools)
+# ArcanumFleet MCP Server (25 Live x402 v2 Tools)
 
 [![mcptry](https://mcptry.com/badge/com.arcanumfleet/mcp)](https://mcptry.com/servers/com.arcanumfleet/mcp)
 [![ArcanumFleet MCP Server — listed on Serverdex](https://serverdex.io/brand/badge.svg)](https://serverdex.io/server/io-github-larynab-arcanumfleet-mcp-server?utm_source=badge)
 
-23 live pay-per-call Solana, Base, XRPL, Hyperliquid & web tools over x402 v2 (USDC, no API keys).
+25 live pay-per-call Solana, Base, XRPL, Hyperliquid & web tools over x402 v2 (USDC, no API keys).
 
 - **Primary Remote MCP (Streamable HTTP):** `https://arcanumfleet.com/mcp`
 - **Always-On Cloudflare Edge Mirror:** `https://edge.arcanumfleet.com/mcp`
@@ -27,7 +27,7 @@
 
 Or connect directly via Streamable HTTP to `https://arcanumfleet.com/mcp` (`initialize` and `tools/list` are free; `tools/call` settles per-call via x402 v2 in USDC on Base, Solana, Avalanche, Polygon, Arbitrum, or RLUSD/XRP on XRPL).
 
-## All 23 Live Tools
+## All 25 Live Tools
 
 | Tool | Price | Purpose |
 | --- | --- | --- |
