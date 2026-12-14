@@ -2,6 +2,7 @@
 
 [![mcptry](https://mcptry.com/badge/com.arcanumfleet/mcp)](https://mcptry.com/servers/com.arcanumfleet/mcp)
 <a href="https://serverdex.io/server/io-github-larynab-arcanumfleet-mcp-server?utm_source=report-badge"><img src="https://serverdex.io/server/io-github-larynab-arcanumfleet-mcp-server/report-badge.svg" alt="ArcanumFleet MCP Server — Serverdex Report Card B" height="22"></a>
+[![M8ven Score](https://m8ven.ai/badge/mcp/larynab-arcanumfleet-mcp-server-x8uohr?v=fbb5a9b043bb9d7c38604a139f3b2bc2)](https://m8ven.ai/mcp/larynab-arcanumfleet-mcp-server-x8uohr?s=readme)
 
 25 live pay-per-call Solana, Base, XRPL, Hyperliquid & web tools over x402 v2 (USDC, no API keys).
 
