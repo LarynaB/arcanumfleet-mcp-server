@@ -32,9 +32,9 @@ Or connect directly via Streamable HTTP to `https://arcanumfleet.com/mcp` (`init
 
 | Tool | Price | Purpose |
 | --- | --- | --- |
-| `arcanum_pulse` | $0.002 USDC | Returns a live snapshot of sanitized Solana SPL momentum and audit signals from ArcanumFleet's local scanner. |
-| `arcanum_audit` | $0.005 USDC | Runs a full rug-check and safety verdict on one Solana SPL token mint. |
-| `arcanum_engrams` | $0.01 USDC | Retrieves ArcanumFleet's distilled Solana order-flow, risk, and execution heuristics evolved from live trades. |
+| `arcanum_pulse` | $0.001 USDC | Returns a live snapshot of sanitized Solana SPL momentum and audit signals from ArcanumFleet's local scanner. |
+| `arcanum_audit` | $0.002 USDC | Runs a full rug-check and safety verdict on one Solana SPL token mint. |
+| `arcanum_engrams` | $0.003 USDC | Retrieves ArcanumFleet's distilled Solana order-flow, risk, and execution heuristics evolved from live trades. |
 | `arcanum_consensus_vote` | $0.01 USDC | Produces a 10-node Consensus Admiral BUY or SKIP trade decision for one Solana SPL token mint. |
 | `arcanum_liquidity_check` | $0.002 USDC | Checks real-time Solana SPL pool depth, 24h volume, and swap readiness (>= $15k liquidity) via DexScreener. |
 | `arcanum_smart_money` | $0.005 USDC | Inspects top-10 holder concentration, insider networks, and mint/freeze authority status for a Solana SPL mint via RugCheck. |
@@ -55,3 +55,5 @@ Or connect directly via Streamable HTTP to `https://arcanumfleet.com/mcp` (`init
 | `arcanum_url_safety` | $0.001 USDC | Scans any public HTTP/HTTPS URL for redirect chains, HTTPS status, latency, and security headers (HSTS, CSP, XFO, XCTO). |
 | `arcanum_coingecko_alpha` | $0.002 USDC | Fetches the top 10 multi-chain trending tokens from CoinGecko with market cap rank, USD price, and 24h % change. |
 | `arcanum_evm_honeypot_check` | $0.002 USDC | Scans an EVM token contract (Base, Ethereum, Arbitrum, Polygon, Avalanche) for honeypot traps, buy/sell taxes, mint/proxy risks, and DEX liquidity via GoPlus and DexScreener. |
+| `arcanum_btc_perp_regime` | $0.005 USDC | Computes a live BTC perpetual regime signal (UP, DOWN, or WAIT) with 4h/1h EMA alignment, Hyperliquid funding and open interest, and EWMA volatility. |
+| `arcanum_token_gate_verdict` | $0.005 USDC | Evaluates a Solana or Avalanche token against live DexScreener liquidity, buy-pressure, and chop gates with empirically calibrated historical gate statistics. |
